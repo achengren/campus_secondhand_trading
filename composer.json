@@ -1,0 +1,9 @@
+{
+    "name": "campus/ershou",
+    "description": "校园二手交易平台",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}

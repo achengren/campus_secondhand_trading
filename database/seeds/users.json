@@ -1,0 +1,50 @@
+[
+    {
+        "student_id": "2100093000",
+        "password": "0000000000",
+        "phone": "1360006695",
+        "name": "小智"
+    },
+    {
+        "student_id": "2100093011",
+        "password": "12345678",
+        "phone": "1379420000",
+        "name": "小曹"
+    },
+    {
+        "student_id": "2000199",
+        "password": "000000",
+        "phone": "123456789",
+        "name": "小李"
+    },
+    {
+        "student_id": "2006",
+        "password": "123456",
+        "phone": "13666666",
+        "name": "小明"
+    },
+    {
+        "student_id": "2003",
+        "password": "0000",
+        "phone": "13645678",
+        "name": "信管"
+    },
+    {
+        "student_id": "2100093001",
+        "password": "wang123456",
+        "phone": "13800010001",
+        "name": "王同学"
+    },
+    {
+        "student_id": "2100093002",
+        "password": "li123456",
+        "phone": "13800010002",
+        "name": "李同学"
+    },
+    {
+        "student_id": "2100093003",
+        "password": "zhang123456",
+        "phone": "13800010003",
+        "name": "张同学"
+    }
+]

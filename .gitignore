@@ -1,0 +1,11 @@
+# Claude Code 本地配置
+.claude/
+
+# Composer（应用使用 src/Core/Autoloader.php，vendor 无需提交）
+vendor/
+
+# 运行时/系统杂项
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
